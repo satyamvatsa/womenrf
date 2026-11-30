@@ -7,7 +7,7 @@ import { STORIES } from '@/lib/stories';
 import type { Story, StoryBlock } from '@/lib/stories';
 
 const PAGE_TITLE = `Stories`;
-const PAGE_DESCRIPTION = `Personal stories shared with Women's Rights First, including the stories of our 16 Days of Activism campaign.`;
+const PAGE_DESCRIPTION = `Our stories of impact for 16 Days of Activism.`;
 
 function getLocalePrefix(pathname: string): string {
   const first = pathname.split('/').filter(Boolean)[0];
