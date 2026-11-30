@@ -74,6 +74,11 @@ export const STORIES: Story[] = [
         type: 'p',
         text: `When girls go outside, we face street harassment. Their words are hard to bear. Even on the road, women cannot walk comfortably.`,
       },
+      { type: 'heading', text: `Everything Stayed Unfinished` },
+      {
+        type: 'p',
+        text: `My school, my studies, my dreams. When I see other girls graduate, my heart breaks, and I say, "I wish I had this opportunity too."`,
+      },
       { type: 'heading', text: `A New Beginning` },
       {
         type: 'p',
@@ -83,21 +88,16 @@ export const STORIES: Story[] = [
         type: 'p',
         text: `I gained experience in digital marketing, SEO, email marketing and graphic design. I could work from home, earn something, and build my online presence. I also learned that my baking skill could build my future.`,
       },
-      { type: 'heading', text: `Everything Stayed Unfinished` },
-      {
-        type: 'p',
-        text: `My school, my studies, my dreams. When I see other girls graduate, my heart breaks, and I say, "I wish I had this opportunity too."`,
-      },
     ],
   },
   {
     slug: 'the-day-the-classrooms-went-silent',
     title: `The Day the Classrooms Went Silent`,
-    subtitle: `A true story from inside Afghanistan`,
+    subtitle: `A true story from inside Afghanistan about the closure of the health institutes`,
     author: `Zaro`,
     date: `December 3, 2024`,
     tag: `16 Days of Activism`,
-    excerpt: `A true story from inside Afghanistan, told by an educator who had to tell her students that their institute was closed.`,
+    excerpt: `A true story from inside Afghanistan, told by an educator who had to tell her students that their health institute was closed.`,
     cover: `/images/stories/classrooms-1.jpg`,
     coverAlt: `Story title card: The Day the Classrooms Went Silent. A young woman sits on a bed in the evening light with her face in her hands, and a phone showing an official notice glows beside her.`,
     imageCaption: ``,
@@ -105,7 +105,7 @@ export const STORIES: Story[] = [
       { type: 'p', text: `It was a December afternoon in 2024.` },
       {
         type: 'p',
-        text: `I had just drifted off to sleep when my sister came running into the room, breathless and rushed, shaking me awake: "Zaro, wake up—what is this?" Still half-asleep, I sat up and looked at the screen. There it was: the official notice announcing the closure of the institutes, shared in our group chat.`,
+        text: `I had just drifted off to sleep when my sister came running into the room, breathless and rushed, shaking me awake: "Zaro, wake up—what is this?" Still half-asleep, I sat up and looked at the screen. There it was: the official notice announcing the closure of the health institutes, shared in our group chat.`,
       },
       {
         type: 'p',
@@ -140,7 +140,7 @@ export const STORIES: Story[] = [
       },
       {
         type: 'p',
-        text: `Just three days after that announcement, news arrived that several of them had been engaged, with the closure of the institutes used as the very excuse. Now, the majority of them have given in to marriage, hoping that by doing so, they might at least lift a burden off their families' shoulders.`,
+        text: `Just three days after that announcement, news arrived that marriages had begun for several of them, with the closure of the institutes used as the very excuse. Now, the majority of them have given in to marriage, hoping that by doing so, they might at least lift a burden off their families' shoulders.`,
       },
       {
         type: 'p',
